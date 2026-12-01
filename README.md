@@ -10,6 +10,17 @@ A small, free AI assistant that gets tasks done. One page, no build step, no API
 
 ![Aria](https://img.shields.io/badge/cost-free-161616) ![No build step](https://img.shields.io/badge/build-none-161616) ![License](https://img.shields.io/badge/license-MIT-161616)
 
+> [!NOTE]
+> **Notice — a two-week pause on updates**
+>
+> Aria will not receive any updates for the next two weeks. Version 1.3.1 remains the current
+> release and stays available and unchanged on the web, on Android, on Windows and on itch.io.
+> No new versions, fixes or builds will be published until approximately 15 December 2026, as the
+> maintainer is occupied with other commitments during this period. Reports and requests received
+> in the meantime will be reviewed once work resumes. Thank you for your patience, and thank you
+> for using Aria.
+
+
 ## What it is
 
 Aria is a normal chat window with one change of emphasis: you give her a task rather than a question. A file to read, a plan to build, a script to fix, a form to fill, a week to organise — she works out what finished looks like, does it, and gives you the thing itself instead of advice about it. It is deliberately plain: a text field, a paperclip, a timeline of replies, and nothing to configure.
